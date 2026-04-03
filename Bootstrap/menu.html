@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savannah Bites - Menu</title>
+    <link rel="icon" type="image/x-icon" href="images/icon.jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+    <img src="images/logo.jpeg" alt="Logo" height="40" class="me-2">
+    Savannah Bites
+</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link active" href="menu.html">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+        <div class="d-flex justify-content-between align-items-center mb-5">
+            <h2 class="section-title">Our Menu</h2>
+            
+            <!-- Cart Button -->
+            <button class="btn btn-warning position-relative" onclick="showCart()">
+                🛒 Cart 
+                <span id="cart-count" class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                    0
+                </span>
+            </button>
+        </div>
+
+        <!-- Starters -->
+        <h4 class="menu-category">Starters</h4>
+        <ul class="list-group mb-5">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Samosas 
+                <span class="text-muted">UGX 15,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Samosas', 15000)">Add to Cart</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Fresh Avocado Salad 
+                <span class="text-muted">UGX 18,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Fresh Avocado Salad', 18000)">Add to Cart</button>
+            </li>
+        </ul>
+
+        <!-- Main Dishes -->
+        <h4 class="menu-category">Main Dishes</h4>
+        <ul class="list-group mb-5">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Matoke with Groundnut Sauce 
+                <span class="text-muted">UGX 28,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Matoke with Groundnut Sauce', 28000)">Add to Cart</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Chicken Luwombo 
+                <span class="text-muted">UGX 32,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Chicken Luwombo', 32000)">Add to Cart</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Grilled Muchomo 
+                <span class="text-muted">UGX 35,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Grilled Muchomo', 35000)">Add to Cart</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Beef Steak 
+                <span class="text-muted">UGX 45,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Beef Steak', 45000)">Add to Cart</button>
+            </li>
+        </ul>
+
+        <!-- Drinks -->
+        <h4 class="menu-category">Drinks</h4>
+        <ul class="list-group">
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Fresh Passion Juice 
+                <span class="text-muted">UGX 10,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Fresh Passion Juice', 10000)">Add to Cart</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Mango Smoothie 
+                <span class="text-muted">UGX 12,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Mango Smoothie', 12000)">Add to Cart</button>
+            </li>
+            <li class="list-group-item d-flex justify-content-between align-items-center">
+                Uganda Waragi Cocktail 
+                <span class="text-muted">UGX 18,000</span>
+                <button class="btn btn-sm btn-outline-warning ms-3" onclick="addToCart('Uganda Waragi Cocktail', 18000)">Add to Cart</button>
+            </li>
+        </ul>
+    </div>
+
+    <div class="modal fade" id="cartModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Your Cart</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <ul id="cart-items" class="list-group"></ul>
+                    <hr>
+                    <h5>Total: <span id="cart-total" class="text-warning">UGX 0</span></h5>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-warning" onclick="checkout()">Checkout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+<footer class="py-4 text-center">
+  <div class="container">
+    
+    <div class="row text-center g-4">
+      
+      <div class="col-4 col-md-3">
+        <a href="tel:+256704825331" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-telephone-fill fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Contact</small>
+        </a>
+      </div>
+
+      <div class="col-4 col-md-3">
+        <a href="https://www.instagram.com/savannahbites/" target="_blank" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-instagram fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Instagram</small>
+        </a>
+      </div>
+
+      <div class="col-4 col-md-3">
+        <a href="https://www.facebook.com/savannahbites" target="_blank" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-facebook fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Facebook</small>
+        </a>
+      </div>
+
+      <div class="col-4 col-md-3">
+        <a href="https://maps.google.com/?q=Kampala+Uganda" target="_blank" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-geo-alt-fill fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Location</small>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-12 text-center">
+        <p class="mb-0 text-muted small">
+          &copy; 2026 Savannah Bites Restaurant • Kampala, Uganda
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

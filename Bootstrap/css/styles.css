@@ -1,0 +1,71 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.navbar {
+    background-color: #2c3e50 !important;
+}
+.navbar {
+    font-family: 'Times New Roman', Times, serif;
+}
+/* Full Screen Sliding Hero */
+#hero {
+  height: 50vh;
+  width: 215vh;                  /* Full viewport height */
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+#hero .carousel-inner,
+#hero .carousel-item {
+  height: 100%;
+}
+
+#hero img {
+  height: 100% !important;
+  object-fit: cover;                /* This is the key - fills without distortion */
+  object-position: center;
+}
+
+/* Ensure content stays above everything */
+#hero .z-3 {
+  z-index: 3;
+}
+
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+.card img {
+    height: 60%;
+    width: 100%;
+}
+
+.section-title {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.section-title:after {
+    content: '';
+    position: absolute;
+    width: 70px;
+    height: 3px;
+    background: #e67e22;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+footer {
+    background-color: #2c3e50;
+    color: white;
+}
+.footer-text {
+  color: white;
+}

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Savannah Bites - Contact</title>
+    <link rel="icon" type="image/x-icon" href="images/icon.jpeg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+    <img src="images/logo.jpeg" alt="Logo" height="40" class="me-2">
+    Savannah Bites
+</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5">
+    <h2 class="section-title text-center mb-5">CONTACT US</h2>
+    
+    <div class="row">
+        <div class="col-lg-6">
+            <h5>Contact Details</h5>
+            <ul class="list-unstyled">
+                <li>📞 Phone: +256 704 825 331</li>
+                <li>✉️ Email: collintyer5331@gmail.com</li>
+                <li>📍 Location: Kampala, Uganda</li>
+            </ul>
+
+            <h5 class="mt-5">Reservation Form</h5>
+            <form id="contactForm">
+                <div class="mb-3">
+                    <label class="form-label">Name</label>
+                    <input type="text" class="form-control" id="name" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Date</label>
+                        <input type="date" class="form-control" required>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Number of People</label>
+                        <input type="number" class="form-control" min="1" value="2" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-warning">Reserve Table</button>
+            </form>
+        </div>
+        
+        <div class="col-lg-6 mt-5 mt-lg-0">
+            <h5>Location</h5>
+            <div class="ratio ratio-16x9">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8!2d32.589!3d0.313!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dd9e2f2f2f2f2%3A0x1234567890abcdef!2sKampala%2C+Uganda!5e0!3m2!1sen!2sug!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer class="py-4 text-center">
+  <div class="container">
+    
+    <div class="row text-center g-4">
+      
+      <div class="col-4 col-md-3">
+        <a href="tel:+256704825331" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-telephone-fill fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Contact</small>
+        </a>
+      </div>
+
+      <div class="col-4 col-md-3">
+        <a href="https://www.instagram.com/savannahbites/" target="_blank" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-instagram fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Instagram</small>
+        </a>
+      </div>
+
+      <div class="col-4 col-md-3">
+        <a href="https://www.facebook.com/savannahbites" target="_blank" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-facebook fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Facebook</small>
+        </a>
+      </div>
+
+      <div class="col-4 col-md-3">
+        <a href="https://maps.google.com/?q=Kampala+Uganda" target="_blank" class="text-white text-decoration-none d-flex flex-column align-items-center">
+          <i class="bi bi-geo-alt-fill fs-1 fs-md-2 mb-2"></i>
+          <small class="d-none d-md-inline">Location</small>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="row mt-5">
+      <div class="col-12 text-center">
+        <p class="mb-0 text-muted small">
+          &copy; 2026 Savannah Bites Restaurant • Kampala, Uganda
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
